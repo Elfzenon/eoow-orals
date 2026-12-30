@@ -1,5 +1,5 @@
 // Keeps a copy of the app on the device so it opens with no signal.
-const CACHE = 'eoow-orals-688d38';
+const CACHE = 'eoow-orals-91c8bb';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
 // cache: 'reload' gets the files from the website itself, not an old copy the browser kept.
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
